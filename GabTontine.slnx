@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="GabTontine.BLL/GabTontine.BLL.csproj" />
+  <Project Path="GabTontine.DAL/GabTontine.DAL.csproj" />
+  <Project Path="GabTontine.Models/GabTontine.Models.csproj" />
+  <Project Path="GabTontine.Tests/GabTontine.Tests.csproj" />
+  <Project Path="GabTontine.UI/GabTontine.UI.csproj" />
+  <Project Path="GabTontine/GabTontine.csproj" Id="c17884b4-4dfe-4bdd-a6ab-d0c93260565f" />
+</Solution>

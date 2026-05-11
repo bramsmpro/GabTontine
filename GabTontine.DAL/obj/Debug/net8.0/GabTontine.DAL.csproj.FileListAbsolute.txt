@@ -1,0 +1,5 @@
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net8.0\GabTontine.DAL.csproj.AssemblyReference.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net8.0\GabTontine.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net8.0\GabTontine.DAL.AssemblyInfoInputs.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net8.0\GabTontine.DAL.AssemblyInfo.cs
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net8.0\GabTontine.DAL.csproj.CoreCompileInputs.cache

@@ -1,0 +1,17 @@
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.csproj.AssemblyReference.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.AssemblyInfoInputs.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.AssemblyInfo.cs
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\bin\Debug\net10.0\GabTontine.DAL.deps.json
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\bin\Debug\net10.0\GabTontine.DAL.runtimeconfig.json
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\bin\Debug\net10.0\GabTontine.DAL.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\bin\Debug\net10.0\GabTontine.DAL.pdb
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\bin\Debug\net10.0\GabTontine.Models.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\bin\Debug\net10.0\GabTontine.Models.pdb
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTonti.AFDB4FE5.Up2Date
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\refint\GabTontine.DAL.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.pdb
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\GabTontine.DAL.genruntimeconfig.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.DAL\obj\Debug\net10.0\ref\GabTontine.DAL.dll

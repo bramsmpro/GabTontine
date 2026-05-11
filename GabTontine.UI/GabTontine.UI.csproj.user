@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FormDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormDetailTontine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormEchangeTour.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormInscription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormInvitation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormMembre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormPaiement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormRapport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormTontine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormValidationSuppression.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

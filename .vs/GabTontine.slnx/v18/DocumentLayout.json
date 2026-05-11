@@ -1,0 +1,774 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\forminvitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\forminvitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\forminvitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\forminvitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\tontineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\tontineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\forminscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\forminscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\forminscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\forminscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formdetailtontine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formdetailtontine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formdetailtontine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formdetailtontine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formvalidationsuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formvalidationsuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formvalidationsuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formvalidationsuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\suppressionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\suppressionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\gabtontinecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\gabtontinecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\validationsuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\validationsuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\demandesuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\demandesuppression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formechangetour.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formechangetour.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formechangetour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formechangetour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\tourservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\tourservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formechangetour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formechangetour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formdetailtontine.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formdetailtontine.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\invitationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\invitationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\invitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\invitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\gabtontine.ui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\gabtontine.ui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.ui\\formpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\gabtontine.ui\\formpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A2FD8B-B7FC-9D9B-9085-64B61E60B441}|GabTontine.UI\\GabTontine.UI.csproj|solutionrelative:gabtontine.ui\\formpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\gabtontine.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\gabtontine.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\gabtontine.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\gabtontine.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\cotisationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\cotisationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\membreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\membreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.bll\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BAD6D7C-2948-A29A-756F-BEF993D5CCCC}|GabTontine.BLL\\GabTontine.BLL.csproj|solutionrelative:gabtontine.bll\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\tourrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\tourrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\cotisationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\cotisationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\membrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\membrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\tontinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\tontinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.dal\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3477B88E-B5AB-0187-EA4D-878B7CD43A4F}|GabTontine.DAL\\GabTontine.DAL.csproj|solutionrelative:gabtontine.dal\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\cotisation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\cotisation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\membre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\membre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|c:\\users\\imran\\downloads\\c#\\gabtontine\\gabtontine.models\\tontine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476EC181-77EE-EDE2-D5BC-F46A3AE39EEB}|GabTontine.Models\\GabTontine.Models.csproj|solutionrelative:gabtontine.models\\tontine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDashboard.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormDashboard.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDashboard.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormDashboard.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAMwCAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:44:16.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Utilisateur.cs",
+              "RelativeToolTip": "GabTontine.Models\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:20:38.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TontineService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\TontineService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\TontineService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\TontineService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\TontineService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwEAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:06:19.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormInscription.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInscription.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormInscription.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInscription.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormInscription.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAkwDIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:56:15.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormInvitation.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInvitation.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormInvitation.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInvitation.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormInvitation.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAgwFwBAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:47:59.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormLogin.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormLogin.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormLogin.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAiwP8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:57:28.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormDetailTontine.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDetailTontine.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormDetailTontine.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDetailTontine.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormDetailTontine.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAADwvwsBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:24:56.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormValidationSuppression.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormValidationSuppression.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormValidationSuppression.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormValidationSuppression.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormValidationSuppression.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAuwPcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:05:33.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SuppressionService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\SuppressionService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\SuppressionService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\SuppressionService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\SuppressionService.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAuwLMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:03:41.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ValidationSuppression.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\ValidationSuppression.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\ValidationSuppression.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\ValidationSuppression.cs",
+              "RelativeToolTip": "GabTontine.Models\\ValidationSuppression.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:00:51.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DemandeSuppression.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\DemandeSuppression.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\DemandeSuppression.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\DemandeSuppression.cs",
+              "RelativeToolTip": "GabTontine.Models\\DemandeSuppression.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA5wA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T19:28:54.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GabTontineContext.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\GabTontineContext.cs",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\GabTontineContext.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\GabTontineContext.cs",
+              "RelativeToolTip": "GabTontine.DAL\\GabTontineContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:23:26.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormRapport.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormRapport.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormRapport.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormRapport.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormRapport.cs",
+              "ViewState": "AgIAAJkBAAAAAAAAAAAAwKgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:06:07.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TourService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\TourService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\TourService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\TourService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\TourService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:10:44.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormEchangeTour.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormEchangeTour.Designer.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormEchangeTour.Designer.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormEchangeTour.Designer.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormEchangeTour.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T23:49:51.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormEchangeTour.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormEchangeTour.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormEchangeTour.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormEchangeTour.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormEchangeTour.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAADwv+EAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T23:36:55.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormDetailTontine.resx",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDetailTontine.resx",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormDetailTontine.resx",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDetailTontine.resx",
+              "RelativeToolTip": "GabTontine.UI\\FormDetailTontine.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-07T23:23:52.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\Program.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\Program.cs",
+              "RelativeToolTip": "GabTontine.UI\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:37:15.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Invitation.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Invitation.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\Invitation.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Invitation.cs",
+              "RelativeToolTip": "GabTontine.Models\\Invitation.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA8wBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:43:46.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InvitationService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\InvitationService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\InvitationService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\InvitationService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\InvitationService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAuwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:46:01.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GabTontine.UI",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\GabTontine.UI.csproj",
+              "RelativeDocumentMoniker": "GabTontine.UI\\GabTontine.UI.csproj",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\GabTontine.UI.csproj",
+              "RelativeToolTip": "GabTontine.UI\\GabTontine.UI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-03T21:11:00.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FormMembre.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormMembre.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormMembre.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormMembre.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormMembre.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAuwNAAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:49:12.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormPaiement.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormPaiement.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormPaiement.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormPaiement.cs",
+              "RelativeToolTip": "GabTontine.UI\\FormPaiement.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAIwMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:41:05.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GabTontine.DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\GabTontine.DAL.csproj",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\GabTontine.DAL.csproj",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\GabTontine.DAL.csproj",
+              "RelativeToolTip": "GabTontine.DAL\\GabTontine.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-03T20:22:15.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GabTontine.BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\GabTontine.BLL.csproj",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\GabTontine.BLL.csproj",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\GabTontine.BLL.csproj",
+              "RelativeToolTip": "GabTontine.BLL\\GabTontine.BLL.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-03T18:04:45.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CotisationService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\CotisationService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\CotisationService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\CotisationService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\CotisationService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:09:07.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MembreService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\MembreService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\MembreService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\MembreService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\MembreService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:06:57.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\AuthService.cs",
+              "RelativeDocumentMoniker": "GabTontine.BLL\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.BLL\\AuthService.cs",
+              "RelativeToolTip": "GabTontine.BLL\\AuthService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:05:22.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TourRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\TourRepository.cs",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\TourRepository.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\TourRepository.cs",
+              "RelativeToolTip": "GabTontine.DAL\\TourRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T18:04:02.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CotisationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\CotisationRepository.cs",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\CotisationRepository.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\CotisationRepository.cs",
+              "RelativeToolTip": "GabTontine.DAL\\CotisationRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:47:25.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MembreRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\MembreRepository.cs",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\MembreRepository.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\MembreRepository.cs",
+              "RelativeToolTip": "GabTontine.DAL\\MembreRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:46:05.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TontineRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\TontineRepository.cs",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\TontineRepository.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\TontineRepository.cs",
+              "RelativeToolTip": "GabTontine.DAL\\TontineRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:44:38.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "GabTontine.DAL\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.DAL\\DatabaseInitializer.cs",
+              "RelativeToolTip": "GabTontine.DAL\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T17:43:26.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Tour.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Tour.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\Tour.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Tour.cs",
+              "RelativeToolTip": "GabTontine.Models\\Tour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:19:48.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Cotisation.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Cotisation.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\Cotisation.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Cotisation.cs",
+              "RelativeToolTip": "GabTontine.Models\\Cotisation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:18:29.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Membre.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Membre.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\Membre.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Membre.cs",
+              "RelativeToolTip": "GabTontine.Models\\Membre.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:17:43.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Tontine.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Tontine.cs",
+              "RelativeDocumentMoniker": "GabTontine.Models\\Tontine.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.Models\\Tontine.cs",
+              "RelativeToolTip": "GabTontine.Models\\Tontine.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:16:32.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDashboard.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormDashboard.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDashboard.cs [Design]",
+              "RelativeToolTip": "GabTontine.UI\\FormDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:44:12.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormLogin.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormLogin.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormLogin.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormLogin.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:57:26.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormInvitation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInvitation.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormInvitation.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInvitation.cs [Design]",
+              "RelativeToolTip": "GabTontine.UI\\FormInvitation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T20:47:44.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormInscription.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInscription.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormInscription.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormInscription.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormInscription.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:54:54.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormDetailTontine.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDetailTontine.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormDetailTontine.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormDetailTontine.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormDetailTontine.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:24:36.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormValidationSuppression.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormValidationSuppression.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormValidationSuppression.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormValidationSuppression.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormValidationSuppression.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:05:00.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormRapport.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormRapport.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormRapport.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormRapport.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormRapport.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:06:01.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormEchangeTour.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormEchangeTour.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormEchangeTour.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormEchangeTour.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormEchangeTour.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T23:36:49.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormMembre.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormMembre.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormMembre.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormMembre.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormMembre.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:49:08.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormPaiement.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormPaiement.cs",
+              "RelativeDocumentMoniker": "GabTontine.UI\\FormPaiement.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\C#\\GabTontine\\GabTontine.UI\\FormPaiement.cs [Conception]",
+              "RelativeToolTip": "GabTontine.UI\\FormPaiement.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:41:02.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

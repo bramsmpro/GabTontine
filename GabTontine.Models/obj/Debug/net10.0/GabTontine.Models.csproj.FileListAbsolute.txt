@@ -1,0 +1,11 @@
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\bin\Debug\net10.0\GabTontine.Models.deps.json
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\bin\Debug\net10.0\GabTontine.Models.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\bin\Debug\net10.0\GabTontine.Models.pdb
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\GabTontine.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\GabTontine.Models.AssemblyInfoInputs.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\GabTontine.Models.AssemblyInfo.cs
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\GabTontine.Models.csproj.CoreCompileInputs.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\GabTontine.Models.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\refint\GabTontine.Models.dll
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\GabTontine.Models.pdb
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Models\obj\Debug\net10.0\ref\GabTontine.Models.dll

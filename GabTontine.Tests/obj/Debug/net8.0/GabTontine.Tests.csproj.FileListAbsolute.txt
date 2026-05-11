@@ -1,0 +1,6 @@
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_GabTontine.Tests
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Tests\obj\Debug\net8.0\GabTontine.Tests.csproj.AssemblyReference.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Tests\obj\Debug\net8.0\GabTontine.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Tests\obj\Debug\net8.0\GabTontine.Tests.AssemblyInfoInputs.cache
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Tests\obj\Debug\net8.0\GabTontine.Tests.AssemblyInfo.cs
+C:\Users\Imran\Downloads\C#\GabTontine\GabTontine.Tests\obj\Debug\net8.0\GabTontine.Tests.csproj.CoreCompileInputs.cache
